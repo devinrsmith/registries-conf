@@ -9,7 +9,7 @@ buildGoModule (finalAttrs: {
     fileset = lib.fileset.unions [ ./go.mod ./go.sum ./cmd ];
   };
 
-  vendorHash = "sha256-7jB3jvSDpKciff4yQG24v6G7eL+oH2MiAMtOcuRUsD8=";
+  vendorHash = "sha256-eAaHIKPFHwp0yWBk/jARjciFN4AosAEeNArMPrIjVWU=";
 
   subPackages = [ "cmd/registries-conf" ];
 
