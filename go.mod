@@ -2,7 +2,7 @@ module github.com/devinrsmith/registries-conf
 
 go 1.26.0
 
-require go.podman.io/image/v5 v5.42.0
+require go.podman.io/image/v5 v5.42.1
 
 require (
 	github.com/BurntSushi/toml v1.6.0 // indirect
