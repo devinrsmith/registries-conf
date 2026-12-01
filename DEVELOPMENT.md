@@ -129,6 +129,15 @@ placeholder. Without `nix-update`, set `vendorHash = lib.fakeHash;`, run
 `nix build`, and copy the hash from the `got:` line of the error. Either way, a
 wrong hash can't slip through: `nix build` fails with a hash mismatch.
 
+If `nix-update` fails with `opening file "/nix/store/…-source": No such file or
+directory`, `nix flake metadata` reported a source path that was never copied
+into the store (seen with Nix 2.35). Copy it in first, then retry:
+
+```sh
+nix flake archive
+nix-update --flake --version=skip default
+```
+
 To see what is out of date, limited to the modules that are actually compiled
 in (a newer version is shown in brackets, e.g. `v1.9.4 [v1.10.2]`):
 
